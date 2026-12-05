@@ -1,7 +1,7 @@
 type Project = {
   title: string;
   desc: string;
-  repo: string;
+  repo?: string;
   demo: string;
   tags: string[];
   icon: React.ReactNode;
@@ -11,7 +11,6 @@ const projects: Project[] = [
   {
     title: "CardioAgent-Ops",
     desc: "Microservices platform for cardio-acoustic analysis. Compared 5 heart sound classifiers (Decision Tree, SVM, CNN, ResNet, Transformer-CNN) tracked with MLflow and exported to ONNX; fine-tuned Qwen2.5-7B with QLoRA inside a LangGraph multi-agent system with RAG on Qdrant, secured by guardrails (Pydantic validation, personal data masking). Dockerized FastAPI API with Redis caching, Pytest, GitHub Actions CI and Prometheus/Grafana monitoring.",
-    repo: "#",
     demo: "#",
     tags: ["PyTorch", "MLflow", "ONNX", "Qwen2.5-7B", "QLoRA", "LangGraph", "Qdrant", "FastAPI", "Redis", "Docker", "Prometheus", "Grafana"],
     icon: (
@@ -24,7 +23,6 @@ const projects: Project[] = [
   {
     title: "Savvily",
     desc: "Intelligent personal finance assistant: expense tracking, savings goals and a prioritized wishlist. Monthly expense forecasting per category with ARIMA, SARIMA and LSTM, benchmarked against naive baselines via rolling-origin backtesting (MAE, sMAPE) with prediction intervals. Financial coaching assistant on Qwen2.5-7B with tool calling (SQL, financial calculations) and GraphRAG on Neo4j, evaluated on 30+ questions against standard RAG.",
-    repo: "#",
     demo: "#",
     tags: ["Python", "FastAPI", "Angular", "PostgreSQL", "ARIMA/SARIMA", "LSTM", "Qwen2.5-7B", "GraphRAG", "Neo4j"],
     icon: (
@@ -37,7 +35,7 @@ const projects: Project[] = [
   {
     title: "Intelligent Banking Platform: Fraud Detection",
     desc: "Decision Tree and Random Forest fraud detection models trained following CRISP-ML, handling class imbalance (class weighting), evaluated on precision, recall and PR-AUC, with a decision threshold tuned to prioritize recall, and served as a Flask REST microservice. Full-stack platform with a customer area (OTP-secured transfers, Redis cache) and an admin console (transaction monitoring, review of flagged transactions).",
-    repo: "#",
+    repo: "https://github.com/safanasri002/pfa2-ML",
     demo: "https://drive.google.com/file/d/1bllB9urEgZE-cQ8uLF4EghuAB1ZOkQpf/view?usp=sharing",
     tags: ["Python", "scikit-learn", "Flask", "Java", "Spring Boot", "Angular", "PostgreSQL", "Redis"],
     icon: <path d="M3 21h18M4 21V10M20 21V10M2 10l10-6 10 6M6 21v-6M10 21v-6M14 21v-6M18 21v-6" />,
@@ -83,13 +81,11 @@ export default function Projects() {
               ))}
             </div>
             <div className="project-links">
-              <a
-                href={project.repo}
-                target={project.repo.startsWith("http") ? "_blank" : undefined}
-                rel={project.repo.startsWith("http") ? "noopener noreferrer" : undefined}
-              >
-                Repo
-              </a>
+              {project.repo && (
+                <a href={project.repo} target="_blank" rel="noopener noreferrer">
+                  Repo
+                </a>
+              )}
               <a
                 href={project.demo}
                 target={project.demo.startsWith("http") ? "_blank" : undefined}
