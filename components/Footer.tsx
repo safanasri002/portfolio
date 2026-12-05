@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer id="contact">
       <p className="eyebrow">Get in touch</p>
-      <h2>Let&apos;s talk</h2>
+      <h2>Let&apos;s <em>talk</em></h2>
       <p>Seeking a 6-month final-year internship in AI and Data starting January 2027. Open to relocation.</p>
       <a
         className="btn-primary contact-cta"
@@ -15,7 +15,7 @@ export default function Footer() {
         Send an email
       </a>
       <Socials />
-      <p className="footnote">© 2026 Safa Nasri. Built with coffee and a bit of code.</p>
+      <p className="footnote">© 2026 Safa Nasri. Made with coffee, care and a bit of code.</p>
     </footer>
   );
 }

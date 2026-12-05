@@ -29,77 +29,77 @@ import {
 } from "@icons-pack/react-simple-icons";
 import type { ComponentType } from "react";
 
-type Skill = { name: string; Icon?: ComponentType<{ color?: string; size?: number; title?: string }>; color: string };
+type Skill = { name: string; Icon?: ComponentType<{ color?: string; size?: number; title?: string }> };
 
 const categories: { title: string; skills: Skill[] }[] = [
   {
     title: "LLMs & Generative AI",
     skills: [
-      { name: "RAG", color: "#22D3EE" },
-      { name: "Hybrid search", color: "#22D3EE" },
-      { name: "Fine-tuning (QLoRA)", color: "#7C5CFF" },
-      { name: "LangGraph", Icon: SiLanggraph, color: "#7C5CFF" },
-      { name: "Multi-agent systems", color: "#7C5CFF" },
-      { name: "Guardrails", color: "#34D399" },
-      { name: "OCR", color: "#F59E0B" },
+      { name: "RAG" },
+      { name: "Hybrid search" },
+      { name: "Fine-tuning (QLoRA)" },
+      { name: "LangGraph", Icon: SiLanggraph },
+      { name: "Multi-agent systems" },
+      { name: "Guardrails" },
+      { name: "OCR" },
     ],
   },
   {
     title: "Machine Learning & Deep Learning",
     skills: [
-      { name: "scikit-learn", Icon: SiScikitlearn, color: "#F7931E" },
-      { name: "PyTorch", Icon: SiPytorch, color: "#EE4C2C" },
-      { name: "Hugging Face", Icon: SiHuggingface, color: "#FFD21E" },
-      { name: "CNN", color: "#7C5CFF" },
-      { name: "LSTM", color: "#7C5CFF" },
-      { name: "ARIMA/SARIMA", color: "#22D3EE" },
+      { name: "scikit-learn", Icon: SiScikitlearn },
+      { name: "PyTorch", Icon: SiPytorch },
+      { name: "Hugging Face", Icon: SiHuggingface },
+      { name: "CNN" },
+      { name: "LSTM" },
+      { name: "ARIMA/SARIMA" },
     ],
   },
   {
     title: "Data & Databases",
     skills: [
-      { name: "SQL", color: "#4169E1" },
-      { name: "PostgreSQL", Icon: SiPostgresql, color: "#4169E1" },
-      { name: "MySQL", Icon: SiMysql, color: "#4479A1" },
-      { name: "Redis", Icon: SiRedis, color: "#DC382D" },
-      { name: "Qdrant", color: "#DC244C" },
-      { name: "Neo4j", Icon: SiNeo4j, color: "#4581C3" },
+      { name: "SQL" },
+      { name: "PostgreSQL", Icon: SiPostgresql },
+      { name: "MySQL", Icon: SiMysql },
+      { name: "Redis", Icon: SiRedis },
+      { name: "Qdrant" },
+      { name: "Neo4j", Icon: SiNeo4j },
     ],
   },
   {
     title: "MLOps & Deployment",
     skills: [
-      { name: "MLflow", Icon: SiMlflow, color: "#0194E2" },
-      { name: "ONNX", Icon: SiOnnx, color: "#9AA3B2" },
-      { name: "Docker", Icon: SiDocker, color: "#2496ED" },
-      { name: "GitHub Actions", Icon: SiGithubactions, color: "#2088FF" },
-      { name: "Prometheus", Icon: SiPrometheus, color: "#E6522C" },
-      { name: "Grafana", Icon: SiGrafana, color: "#F46800" },
-      { name: "Pytest", Icon: SiPytest, color: "#0A9EDC" },
+      { name: "MLflow", Icon: SiMlflow },
+      { name: "ONNX", Icon: SiOnnx },
+      { name: "Docker", Icon: SiDocker },
+      { name: "GitHub Actions", Icon: SiGithubactions },
+      { name: "Prometheus", Icon: SiPrometheus },
+      { name: "Grafana", Icon: SiGrafana },
+      { name: "Pytest", Icon: SiPytest },
     ],
   },
   {
     title: "Development",
     skills: [
-      { name: "Python", Icon: SiPython, color: "#3776AB" },
-      { name: "Java", Icon: SiOpenjdk, color: "#5382A1" },
-      { name: "C++", Icon: SiCplusplus, color: "#00599C" },
-      { name: "TypeScript", Icon: SiTypescript, color: "#3178C6" },
-      { name: "FastAPI", Icon: SiFastapi, color: "#009688" },
-      { name: "Flask", Icon: SiFlask, color: "#9AA3B2" },
-      { name: "Spring Boot", Icon: SiSpringboot, color: "#6DB33F" },
-      { name: "Node.js", Icon: SiNodedotjs, color: "#5FA04E" },
-      { name: "React", Icon: SiReact, color: "#61DAFB" },
-      { name: "Angular", Icon: SiAngular, color: "#DD0031" },
-      { name: "Git", Icon: SiGit, color: "#F03C2E" },
+      { name: "Python", Icon: SiPython },
+      { name: "Java", Icon: SiOpenjdk },
+      { name: "C++", Icon: SiCplusplus },
+      { name: "TypeScript", Icon: SiTypescript },
+      { name: "FastAPI", Icon: SiFastapi },
+      { name: "Flask", Icon: SiFlask },
+      { name: "Spring Boot", Icon: SiSpringboot },
+      { name: "Node.js", Icon: SiNodedotjs },
+      { name: "React", Icon: SiReact },
+      { name: "Angular", Icon: SiAngular },
+      { name: "Git", Icon: SiGit },
     ],
   },
   {
     title: "Soft skills",
     skills: [
-      { name: "Teamwork (Agile, Jira)", Icon: SiJira, color: "#2684FF" },
-      { name: "Communication", color: "#34D399" },
-      { name: "Organization", color: "#F59E0B" },
+      { name: "Teamwork (Agile, Jira)", Icon: SiJira },
+      { name: "Communication" },
+      { name: "Organization" },
     ],
   },
 ];
@@ -116,13 +116,9 @@ export default function Skills() {
           <div className="skill-card glass" key={category.title}>
             <h3>{category.title}</h3>
             <div className="skill-badges">
-              {category.skills.map(({ name, Icon, color }) => (
-                <span
-                  className="skill-badge"
-                  key={name}
-                  style={{ "--badge-color": color } as React.CSSProperties}
-                >
-                  {Icon ? <Icon color={color} size={16} title={name} /> : <span className="skill-dot" />}
+              {category.skills.map(({ name, Icon }) => (
+                <span className="skill-badge" key={name}>
+                  {Icon && <Icon color="currentColor" size={14} title={name} />}
                   {name}
                 </span>
               ))}

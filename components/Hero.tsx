@@ -5,15 +5,14 @@ const focusAreas = ["LLMs & Generative AI", "Machine Learning", "MLOps", "Data"]
 export default function Hero() {
   return (
     <section className="hero-wrap" id="home">
-      <div className="hero-glow" aria-hidden="true" />
       <div className="hero">
         <div className="hero-text">
           <div className="hero-text-top">
             <p className="eyebrow">Computer Engineering Student · ENSIT</p>
             <h1>
-              Hi, I&apos;m <span className="accent">Safa Nasri</span>
+              Hi, I&apos;m <em className="accent">Safa Nasri</em>.
               <br />
-              I build AI solutions that create real value.
+              I build AI that creates <span className="squiggle">real value</span>.
             </h1>
             <p>
               Final-year engineering student passionate about artificial intelligence
@@ -42,7 +41,12 @@ export default function Hero() {
           </div>
         </div>
         <div className="hero-photo">
-          <img src="/profile.jpg" alt="Safa Nasri" />
+          <div className="photo-arch">
+            <img src="/profile.jpg" alt="Safa Nasri" />
+          </div>
+          <span className="sticker" aria-hidden="true">
+            PFE<br />Jan 2027
+          </span>
         </div>
       </div>
     </section>

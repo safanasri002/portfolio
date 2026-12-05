@@ -1,22 +1,22 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, Inter, Fira_Code } from "next/font/google";
+import { Fraunces, DM_Sans, DM_Mono } from "next/font/google";
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({
+const fraunces = Fraunces({
   variable: "--font-display",
-  weight: ["500", "600", "700", "800"],
+  style: ["normal", "italic"],
+  axes: ["SOFT", "opsz"],
   subsets: ["latin"],
 });
 
-const inter = Inter({
+const dmSans = DM_Sans({
   variable: "--font-body",
-  weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
 });
 
-const firaCode = Fira_Code({
+const dmMono = DM_Mono({
   variable: "--font-mono",
-  weight: ["400", "500", "600"],
+  weight: ["400", "500"],
   subsets: ["latin"],
 });
 
@@ -36,7 +36,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${jakarta.variable} ${inter.variable} ${firaCode.variable}`}>
+    <html lang="en" className={`${fraunces.variable} ${dmSans.variable} ${dmMono.variable}`}>
       <body>{children}</body>
     </html>
   );

@@ -17,7 +17,7 @@ export default function Header() {
   return (
     <header>
       <div className="logo">
-        <span className="logo-dot" /> Safa Nasri
+        <span className="logo-dot">✿</span> Safa <em>Nasri</em>
       </div>
       <nav className={open ? "nav-open" : ""}>
         <ul onClick={() => setOpen(false)}>
