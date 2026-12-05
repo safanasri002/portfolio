@@ -1,22 +1,26 @@
 const timeline = [
   {
-    period: "Juil 2026 – Août 2026",
-    role: "Stagiaire en Intelligence Artificielle",
-    place: "Talan Tunisie",
-    project: "Assistant RAG et plateforme d'aide à la décision pour organismes de prestations sociales",
+    period: "Jul 2026 – Aug 2026",
+    role: "AI Engineering Intern",
+    place: "Talan Tunisia",
+    project: "Ad'Ministral: intelligent administrative assistant serving citizens",
     bullets: [
-      "Conçu un assistant RAG sur des passages législatifs, combinant recherche hybride BM25/vectorielle et fusion RRF pour une génération augmentée fiable et traçable.",
-      "Développé un pipeline OCR pour l'analyse automatisée de documents et la détection de fraude documentaire.",
-      "Contribué à une plateforme centralisant la soumission, l'analyse et la décision sur les dossiers citoyens, réduisant le traitement manuel des demandes.",
+      "Co-built a secure citizen portal: personalized checklist of required documents and case tracking.",
+      "Developed a RAG assistant over regulatory texts (LangGraph agent, hybrid BM25 + Qdrant search) and compared 4 LLMs on domain-specific questions.",
+      "Implemented a local document analysis pipeline (Tesseract OCR, Mistral via Ollama) detecting inconsistencies between declared profiles and submitted documents.",
     ],
+    tools: ["Python", "LangGraph", "Qdrant", "Mistral", "Ollama", "Tesseract", "FastAPI", "PostgreSQL", "React", "TypeScript", "Docker", "Git", "Jira"],
   },
   {
-    period: "Juin 2025 – Juil 2025",
-    role: "Stagiaire Développement Web",
+    period: "Jun 2025 – Jul 2025",
+    role: "Web Development Intern",
     place: "COFICAB TN Corporate",
+    project: "MDM COFICAB: mobile equipment management",
     bullets: [
-      "Développé une plateforme MDM avec base relationnelle centralisée et workflow de demandes, remplaçant un processus manuel et réduisant les délais de traitement.",
+      "Delivered a full-stack web application for requesting smartphones and mobile plans, tailored to each employee's category.",
+      "Built an admin back-office: request approval or rejection and a statistics dashboard.",
     ],
+    tools: ["React", "Node.js", "Express", "MySQL"],
   },
 ];
 
@@ -40,6 +44,11 @@ export default function Experience() {
                 <li key={bullet}>{bullet}</li>
               ))}
             </ul>
+            <div className="project-tags timeline-tools">
+              {item.tools.map((tool) => (
+                <span className="project-tag" key={tool}>{tool}</span>
+              ))}
+            </div>
           </li>
         ))}
       </ol>

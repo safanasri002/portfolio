@@ -8,15 +8,14 @@ type Project = {
   inProgress?: boolean;
 };
 
-// TODO: fill in real repo / demo URLs when ready — that's the only thing left here.
 const projects: Project[] = [
   {
     title: "CardioAgent-Ops",
-    desc: "Multi-agent decision-support system for cardio-acoustic diagnosis, combining Decision Tree, SVM, CNN, ResNet, Transformer, and a QLoRA-tuned LLM. LangGraph + RAG on Qdrant, served via FastAPI, tracked with MLflow.",
+    desc: "Microservices platform for cardio-acoustic analysis. Compared 5 heart sound classifiers (Decision Tree, SVM, CNN, ResNet, Transformer-CNN) tracked with MLflow and exported to ONNX; fine-tuned Qwen2.5-7B with QLoRA inside a LangGraph multi-agent system with RAG on Qdrant, secured by guardrails (Pydantic validation, personal data masking). Dockerized FastAPI API with Redis caching, Pytest, GitHub Actions CI and Prometheus/Grafana monitoring.",
     repo: "#",
     demo: "#",
     inProgress: true,
-    tags: ["Python", "LangGraph", "RAG", "Qdrant", "FastAPI", "Docker"],
+    tags: ["PyTorch", "MLflow", "ONNX", "Qwen2.5-7B", "QLoRA", "LangGraph", "Qdrant", "FastAPI", "Redis", "Docker", "Prometheus", "Grafana"],
     icon: (
       <>
         <path d="M2 12h4l1.5-3 3 7 2.5-9 2 5h7" />
@@ -26,11 +25,11 @@ const projects: Project[] = [
   },
   {
     title: "Savvily",
-    desc: "Personal finance assistant with a RAG pipeline (sentence-transformers + Llama 3.1) for conversational guidance and automatic transaction categorization. FastAPI, PostgreSQL, Docker.",
+    desc: "Intelligent personal finance assistant: expense tracking, savings goals and a prioritized wishlist. Monthly expense forecasting per category with ARIMA, SARIMA and LSTM, benchmarked against naive baselines via rolling-origin backtesting (MAE, sMAPE) with prediction intervals. Financial coaching assistant on Qwen2.5-7B with tool calling (SQL, financial calculations) and GraphRAG on Neo4j, evaluated on 30+ questions against standard RAG.",
     repo: "#",
     demo: "#",
     inProgress: true,
-    tags: ["Python", "Llama 3.1", "RAG", "FastAPI", "PostgreSQL"],
+    tags: ["Python", "FastAPI", "Angular", "PostgreSQL", "ARIMA/SARIMA", "LSTM", "Qwen2.5-7B", "GraphRAG", "Neo4j"],
     icon: (
       <>
         <circle cx="12" cy="12" r="9" />
@@ -39,11 +38,11 @@ const projects: Project[] = [
     ),
   },
   {
-    title: "Intelligent Banking Platform",
-    desc: "Real-time fraud detection (Random Forest, >95% accuracy) via a Flask REST microservice, plus a secure full-stack banking platform with 2FA and an admin behavioral-analytics dashboard. Spring Boot, Angular, Redis, JWT.",
+    title: "Intelligent Banking Platform: Fraud Detection",
+    desc: "Decision Tree and Random Forest fraud detection models trained following CRISP-ML, handling class imbalance (class weighting), evaluated on precision, recall and PR-AUC, with a decision threshold tuned to prioritize recall, and served as a Flask REST microservice. Full-stack platform with a customer area (OTP-secured transfers, Redis cache) and an admin console (transaction monitoring, review of flagged transactions).",
     repo: "#",
     demo: "https://drive.google.com/file/d/1bllB9urEgZE-cQ8uLF4EghuAB1ZOkQpf/view?usp=sharing",
-    tags: ["Spring Boot", "Angular", "Flask", "Random Forest", "Redis", "JWT"],
+    tags: ["Python", "scikit-learn", "Flask", "Java", "Spring Boot", "Angular", "PostgreSQL", "Redis"],
     icon: <path d="M3 21h18M4 21V10M20 21V10M2 10l10-6 10 6M6 21v-6M10 21v-6M14 21v-6M18 21v-6" />,
   },
   {
@@ -79,7 +78,7 @@ export default function Projects() {
                 </svg>
               </div>
               <h3>{project.title}</h3>
-              {project.inProgress && <span className="status-badge">En cours</span>}
+              {project.inProgress && <span className="status-badge">In progress</span>}
             </div>
             <p className="desc">{project.desc}</p>
             <div className="project-tags">

@@ -1,6 +1,6 @@
 import Socials from "./Socials";
 
-const focusAreas = ["Artificial Intelligence", "Full-Stack", "Cloud & DevOps", "Data"];
+const focusAreas = ["LLMs & Generative AI", "Machine Learning", "MLOps", "Data"];
 
 export default function Hero() {
   return (
@@ -9,17 +9,18 @@ export default function Hero() {
       <div className="hero">
         <div className="hero-text">
           <div className="hero-text-top">
-            <p className="eyebrow">Software Engineering Student</p>
+            <p className="eyebrow">Computer Engineering Student · ENSIT</p>
             <h1>
               Hi, I&apos;m <span className="accent">Safa Nasri</span>
               <br />
-              I build intelligent, production-ready software.
+              I build AI solutions that create real value.
             </h1>
             <p>
-              I build full-stack applications end to end — from fraud-detection models
-              to real-time platforms — and I&apos;m especially drawn to where machine
-              learning meets solid backend engineering. Currently exploring how far
-              Python, Angular, and a bit of DevOps can take a project.
+              Final-year engineering student passionate about artificial intelligence
+              and data, motivated by building concrete solutions that create value —
+              from RAG assistants and multi-agent systems to forecasting and fraud
+              detection. Seeking a 6-month final-year internship starting in
+              January 2027. Open to relocation.
             </p>
             <div className="focus-tags">
               {focusAreas.map((area) => (
@@ -28,14 +29,14 @@ export default function Hero() {
             </div>
           </div>
           <div className="btn-row">
-            <a className="btn-primary" href="#projects">Voir mes projets</a>
+            <a className="btn-primary" href="#projects">View my projects</a>
             <a
               className="btn-secondary"
               href="https://mail.google.com/mail/?view=cm&fs=1&to=safanasri2003@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Me contacter
+              Contact me
             </a>
             <Socials />
           </div>

@@ -23,11 +23,11 @@ const firaCode = Fira_Code({
 export const metadata: Metadata = {
   title: "Safa Nasri — Portfolio",
   description:
-    "Safa Nasri, software engineering student passionate about Machine Learning, AI, and full-stack development. Explore projects in fraud detection, art auctions, OCR pipelines, and more.",
+    "Safa Nasri, final-year computer engineering student at ENSIT passionate about AI and data. Projects in LLM agents, RAG, time-series forecasting, and fraud detection. Seeking a 6-month final-year internship from January 2027.",
   openGraph: {
     title: "Safa Nasri — Portfolio",
     description:
-      "Software engineering student passionate about Machine Learning, AI, and full-stack development.",
+      "Computer engineering student passionate about AI and data: LLMs, RAG, machine learning, and MLOps.",
     type: "website",
   },
 };
