@@ -5,7 +5,6 @@ type Project = {
   demo: string;
   tags: string[];
   icon: React.ReactNode;
-  inProgress?: boolean;
 };
 
 const projects: Project[] = [
@@ -14,7 +13,6 @@ const projects: Project[] = [
     desc: "Microservices platform for cardio-acoustic analysis. Compared 5 heart sound classifiers (Decision Tree, SVM, CNN, ResNet, Transformer-CNN) tracked with MLflow and exported to ONNX; fine-tuned Qwen2.5-7B with QLoRA inside a LangGraph multi-agent system with RAG on Qdrant, secured by guardrails (Pydantic validation, personal data masking). Dockerized FastAPI API with Redis caching, Pytest, GitHub Actions CI and Prometheus/Grafana monitoring.",
     repo: "#",
     demo: "#",
-    inProgress: true,
     tags: ["PyTorch", "MLflow", "ONNX", "Qwen2.5-7B", "QLoRA", "LangGraph", "Qdrant", "FastAPI", "Redis", "Docker", "Prometheus", "Grafana"],
     icon: (
       <>
@@ -28,7 +26,6 @@ const projects: Project[] = [
     desc: "Intelligent personal finance assistant: expense tracking, savings goals and a prioritized wishlist. Monthly expense forecasting per category with ARIMA, SARIMA and LSTM, benchmarked against naive baselines via rolling-origin backtesting (MAE, sMAPE) with prediction intervals. Financial coaching assistant on Qwen2.5-7B with tool calling (SQL, financial calculations) and GraphRAG on Neo4j, evaluated on 30+ questions against standard RAG.",
     repo: "#",
     demo: "#",
-    inProgress: true,
     tags: ["Python", "FastAPI", "Angular", "PostgreSQL", "ARIMA/SARIMA", "LSTM", "Qwen2.5-7B", "GraphRAG", "Neo4j"],
     icon: (
       <>
@@ -78,7 +75,6 @@ export default function Projects() {
                 </svg>
               </div>
               <h3>{project.title}</h3>
-              {project.inProgress && <span className="status-badge">In progress</span>}
             </div>
             <p className="desc">{project.desc}</p>
             <div className="project-tags">
